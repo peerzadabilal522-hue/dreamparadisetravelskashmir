@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services - Dream Paradise Travels Kashmir</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+body{background:#f5f5f5;}
+header{background:#009688;color:black;padding:15px 30px;display:flex;justify-content:space-between;align-items:center;}
+header h1{font-size:24px;}
+nav a{color:blue;text-decoration:none;margin:0 10px;font-size:15px;}
+nav a:hover{color:yellow;}
+.page-hero{background:linear-gradient(135deg,#009688,#004d40);color:white;text-align:center;padding:60px 20px;}
+.page-hero h2{font-size:42px;margin-bottom:12px;}
+.page-hero p{font-size:18px;opacity:0.9;}
+
+.section{padding:60px 8%;}
+.section h2{text-align:center;color:#009688;margin-bottom:40px;font-size:34px;}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;}
+.service-card{background:white;border-radius:12px;padding:30px;box-shadow:0 4px 16px rgba(0,0,0,0.1);transition:transform 0.3s,box-shadow 0.3s;border-top:4px solid #009688;}
+.service-card:hover{transform:translateY(-6px);box-shadow:0 8px 24px rgba(0,0,0,0.15);}
+.service-card .icon{font-size:44px;margin-bottom:16px;}
+.service-card h3{font-size:20px;color:#333;margin-bottom:10px;}
+.service-card p{font-size:14px;color:#666;line-height:1.7;}
+.service-card .price{display:inline-block;background:#e0f2f1;color:#009688;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:bold;margin-top:14px;}
+.book-btn{display:block;width:100%;padding:11px;background:#ff5722;color:white;border:none;border-radius:6px;cursor:pointer;font-size:14px;font-weight:bold;margin-top:14px;text-align:center;text-decoration:none;}
+.book-btn:hover{background:#e64a19;}
+
+.why-us{background:#009688;color:white;padding:60px 8%;text-align:center;}
+.why-us h2{font-size:34px;margin-bottom:40px;}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;}
+.why-item{padding:20px;background:rgba(255,255,255,0.1);border-radius:10px;}
+.why-item .icon{font-size:36px;margin-bottom:10px;}
+.why-item h4{font-size:16px;margin-bottom:8px;}
+.why-item p{font-size:13px;opacity:0.9;line-height:1.6;}
+
+.cta{padding:60px 8%;text-align:center;background:white;}
+.cta h2{color:#009688;font-size:30px;margin-bottom:15px;}
+.cta p{color:#666;font-size:16px;margin-bottom:25px;}
+.cta-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.cta-btn{padding:14px 30px;border:none;border-radius:8px;font-size:16px;font-weight:bold;cursor:pointer;}
+.cta-btn.primary{background:#ff5722;color:white;}
+.cta-btn.secondary{background:white;color:#009688;border:2px solid #009688;}
+.cta-btn:hover{opacity:0.9;}
+
+footer{background:#222;color:white;text-align:center;padding:20px;}
+@media(max-width:768px){header{flex-direction:column;}nav{margin-top:10px;}.page-hero h2{font-size:28px;}.cta-btns{flex-direction:column;align-items:center;}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Dream Paradise Travels Kashmir</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html#packages">Packages</a>
+<a href="services.html">Services</a>
+<a href="booknow.html">Book Now</a>
+<a href="payment.html">Payment</a>
+<a href="customer.html">Customer</a>
+<a href="admin_login.html">Admin</a>
+</nav>
+</header>
+
+<div class="page-hero">
+<h2>Our Services</h2>
+<p>Complete travel solutions — from Kashmir to the world</p>
+</div>
+
+<section class="section">
+<h2>What We Offer</h2>
+<div class="services-grid">
+
+<div class="service-card">
+<div class="icon">🏔️</div>
+<h3>Kashmir Tour Packages</h3>
+<p>Explore the paradise on Earth. Our exclusive packages cover Gulmarg, Pahalgam, Dal Lake, Sonmarg, and more with premium hospitality.</p>
+<span class="price">Starting ₹15,000 / person</span>
+<a href="booknow.html" class="book-btn">Book This Package</a>
+</div>
+
+<div class="service-card">
+<div class="icon">✈️</div>
+<h3>International Tour Packages</h3>
+<p>Travel the world with us. Dubai, Paris, Turkey, Malaysia, and more — complete packages with flights, hotels, and guided tours.</p>
+<span class="price">Starting ₹70,000 / person</span>
+<a href="booknow.html" class="book-btn">Book This Package</a>
+</div>
+
+<div class="service-card">
+<div class="icon">🕌</div>
+<h3>Umrah Packages</h3>
+<p>Perform Umrah with ease. Our 21-day all-inclusive Umrah packages include flights, Makkah/Madinah hotels, visa, and guidance.</p>
+<span class="price">₹1,20,000 / person (21 Days)</span>
+<a href="booknow.html" class="book-btn">Book This Package</a>
+</div>
+
+<div class="service-card">
+<div class="icon">🏨</div>
+<h3>Hotel Booking</h3>
+<p>Handpicked 3-star, 4-star, and 5-star hotels across all destinations. Enjoy comfort and luxury at the best rates guaranteed.</p>
+<span class="price">Best Rates Guaranteed</span>
+<a href="booknow.html" class="book-btn">Book Hotel</a>
+</div>
+
+<div class="service-card">
+<div class="icon">🚗</div>
+<h3>Cab & Transport Booking</h3>
+<p>Comfortable and reliable cab services for airport pickups, sightseeing, and full-trip transport. Available 24/7.</p>
+<span class="price">Starting ₹1,500 / day</span>
+<a href="booknow.html" class="book-btn">Book Transport</a>
+</div>
+
+<div class="service-card">
+<div class="icon">🧭</div>
+<h3>Tour Guide Services</h3>
+<p>Experienced, friendly, and multilingual guides who make every destination come alive with stories, tips, and local insight.</p>
+<span class="price">₹800 / day per group</span>
+<a href="booknow.html" class="book-btn">Book Guide</a>
+</div>
+
+<div class="service-card">
+<div class="icon">📝</div>
+<h3>Visa Assistance</h3>
+<p>Hassle-free visa processing support for UAE, Schengen, Turkey, Malaysia, and other countries. Document guidance included.</p>
+<span class="price">₹2,000 service fee</span>
+<a href="booknow.html" class="book-btn">Get Visa Help</a>
+</div>
+
+<div class="service-card">
+<div class="icon">🛡️</div>
+<h3>Travel Insurance</h3>
+<p>Protect your journey with comprehensive travel insurance covering medical emergencies, trip cancellation, and lost baggage.</p>
+<span class="price">Starting ₹500 / person</span>
+<a href="booknow.html" class="book-btn">Add Insurance</a>
+</div>
+
+<div class="service-card">
+<div class="icon">🎒</div>
+<h3>Honeymoon Packages</h3>
+<p>Make your special day unforgettable. Romantic honeymoon packages in Kashmir, Goa, Maldives, and other dreamy destinations.</p>
+<span class="price">Custom pricing</span>
+<a href="booknow.html" class="book-btn">Plan Honeymoon</a>
+</div>
+
+</div>
+</section>
+
+<section class="why-us">
+<h2>Why Choose Dream Paradise?</h2>
+<div class="why-grid">
+<div class="why-item">
+<div class="icon">⭐</div>
+<h4>5-Star Experience</h4>
+<p>Premium hospitality and attention to every detail of your journey.</p>
+</div>
+<div class="why-item">
+<div class="icon">💸</div>
+<h4>Best Prices</h4>
+<p>Unbeatable rates with no hidden charges. Clear pricing always.</p>
+</div>
+<div class="why-item">
+<div class="icon">📞</div>
+<h4>24/7 Support</h4>
+<p>Round-the-clock customer support before and during your trip.</p>
+</div>
+<div class="why-item">
+<div class="icon">🔒</div>
+<h4>Safe & Trusted</h4>
+<p>Licensed travel agency with 500+ happy customers and counting.</p>
+</div>
+<div class="why-item">
+<div class="icon">🗺️</div>
+<h4>Local Expertise</h4>
+<p>Deep knowledge of Kashmir and all popular travel destinations.</p>
+</div>
+</div>
+</section>
+
+<section class="cta">
+<h2>Ready to Plan Your Dream Trip?</h2>
+<p>Call us or book online. We'll take care of everything.</p>
+<p style="font-size:18px;font-weight:bold;color:#009688;margin-bottom:20px;">📞 9103001334 &nbsp;|&nbsp; 📧 peerzadabilal522@gmail.com</p>
+<div class="cta-btns">
+<button class="cta-btn primary" onclick="window.location.href='booknow.html'">Book a Tour Now</button>
+<button class="cta-btn secondary" onclick="window.location.href='index.html#contact'">Contact Us</button>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Dream Paradise Travels Kashmir | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

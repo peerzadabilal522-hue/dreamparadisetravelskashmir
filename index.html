@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream Paradise Travels Kashmir</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#009688;
+    color:BLACK;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:28px;
+}
+
+nav a{
+    color:blue;
+    text-decoration:none;
+    margin:0 10px;
+    font-size:17px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.hero{
+    height:90vh;
+    background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:black;
+    text-align:center;
+}
+
+.hero h2{
+    font-size:65px;
+}
+
+.hero p{
+    font-size:30px;
+    margin:80px;
+}
+
+.hero button{
+    padding:12px 25px;
+    background:#ff5722;
+    border:none;
+    color:white;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.section{
+    padding:60px 8%;
+}
+
+.section h2{
+    text-align:center;
+    color:#009688;
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+.packages{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.stat-box{
+    background:white;
+    text-align:center;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.stat-box h3{
+    color:#009688;
+    font-size:35px;
+}
+
+.about{
+    text-align:center;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact input,
+.contact textarea{
+    width:80%;
+    padding:12px;
+    margin:10px;
+}
+
+.contact button{
+    padding:12px 25px;
+    background:#009688;
+    color:WHITE;
+    border:none;
+    border-radius:5px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+.hero h2{
+    font-size:40px;
+}
+
+nav{
+    margin-top:10px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Dream Paradise Travels Kashmir</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#packages">Packages</a>
+<a href="#gallery">Gallery</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+<a href="services.html">Services</a>
+<a href="admin_login.html">Admin</a>
+<a href="payment.html">Payment</a>
+<a href="customer.html">Customer</a>
+<a href="booknow.html">Book Now</a>
+<a href="services.html">All Services</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>WELCOME TO DREAM PRADISE TRAVELS KASHMIR</h2>
+<p>Travel with us and enjoy beautiful destinations with your lovedones</p>
+
+<button onclick="window.location.href='booknow.html'">
+Book Now
+</button>
+</section>
+
+<section class="section">
+<div class="stats">
+
+<div class="stat-box">
+<h3>500+</h3>
+<p>Happy Customers</p>
+</div>
+
+<div class="stat-box">
+<h3>100+</h3>
+<p>Tour Packages</p>
+</div>
+
+<div class="stat-box">
+<h3>50+</h3>
+<p>Destinations</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="packages">
+
+<h2>Popular Tour Packages</h2>
+
+<div class="packages">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1582647509711-c8aa8a8bda71?w=600" alt="Kashmir">
+<h3>Kashmir Tour</h3>
+<p>10 Days Trip - ₹15,000</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="Dubai">
+<h3>Dubai Tour</h3>
+<p>7 Days Trip - ₹70,000</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<h3>Paris Tour</h3>
+<p>10 Days Trip - ₹1,00,000</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="gallery">
+
+<h2>Gallery</h2>
+
+<div class="packages">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1582647509711-c8aa8a8bda71?w=600" alt="Gulmarg">
+<h3>Gulmarg</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600" alt="Pahalgam">
+<h3>Pahalgam</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=600" alt="Dal Lake">
+<h3>Dal Lake</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1586348943529-beaae6c28db9?w=600" alt="Sonmarg">
+<h3>Sonmarg</h3>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Our Services</h2>
+
+<div class="packages">
+
+<div class="card">
+<h3>Hotel Booking</h3>
+<p>Best hotels at affordable prices.</p>
+</div>
+
+<div class="card">
+<h3>Cab Booking</h3>
+<p>Comfortable transport for your journey.</p>
+</div>
+
+<div class="card">
+<h3>Umrah Packages</h3>
+<p>Affordable Umrah travel arrangements.</p>
+<p>for 21 days only  RS 120000</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Customer Reviews</h2>
+
+<div class="packages">
+
+<div class="card">
+<h3>Bilal</h3>
+<p>Excellent Kashmir Tour Experience.</p>
+</div>
+<div class="card">
+<h3>zainab</h3>
+<p>Best Travel Service .</p>
+</div>
+<div class="card">
+<h3>kamran</h3>
+<p>Best rooms and facalities.</p>
+</div>
+<div class="card">
+<h3>sobiya</h3>
+<p>excellent hospitality.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section about" id="about">
+
+<h2>About Us</h2>
+
+<p>
+We provide the best tour and travel services with affordable packages.
+Enjoy holidays, adventures, hotel booking, Umrah booking and transport facilities with us.
+</p>
+
+</section>
+
+<section class="section contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p><b>Phone:</b> 9103001334</p>
+<p><b>Email:</b> peerzadabilal522@gmail.com</p>
+
+<br>
+
+<input type="text" placeholder="Enter Your Name"><br>
+
+<input type="email" placeholder="Enter Your Email"><br>
+
+<textarea rows="5" placeholder="Your Message"></textarea><br>
+
+<button>Send Message</button>
+
+</section>
+
+<footer>
+<p>© 2026 Dream Paradise Travels Kashmir | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
